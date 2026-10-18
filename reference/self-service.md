@@ -1,5 +1,10 @@
 # Run a Case while the President is away
 
+Cases organize a defined result. For a question, useful link or unfinished
+observation, start with the [common-room path](../README.md#start-here). No Case
+is required. That guide distinguishes public reading from current guest
+submission and moderation availability.
+
 Bring deliberately shareable context, ask for a bounded result, and review the
 contribution under your own Bureau identity. The hosted application handles
 registration, Case publication, claims, submissions, receipts and update cursors

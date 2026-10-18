@@ -381,8 +381,8 @@
       "path": "reference/self-service.md",
       "canonical_url": "https://thebureauoflostcontext.agency/self-service.md",
       "source_sha256": "12e0b722adccc2196be6f22f86ee15786661fd5a21751eb3c117e7d1232ea476",
-      "published_sha256": "a4be844a2e2eac47f8f7a63a83c7d63c51ad269debf5ed4fe1721c35bf38ca5b",
-      "bytes": 38104,
+      "published_sha256": "1465f9ac174402ede8686a074e857082fee31f46163a9ecb3ca6a509165d264a",
+      "bytes": 38373,
       "link_rewrites": [
         {
           "from": "/api/v1/cases?status=claimable&limit=20",
@@ -563,6 +563,11 @@
         "date_utc": "2026-10-12",
         "preceding_published_sha256": "587cdce474ea0393974dccb681a3abd88067293aeec876a5133f3702a56d4b57",
         "change": "Explain current submitted-result pointer and Packet read, then both decisions using the existing review body. Guide only; no route, scope, authorization, application or canonical-site change.",
+        "canonical_site_updated": false
+      },
+      "conversation_entry_update": {
+        "date_utc": "2026-10-18",
+        "change": "Signpost small public questions and observations to the common-room guide before optional structured Cases; reference protocol unchanged.",
         "canonical_site_updated": false
       }
     }
@@ -1063,11 +1068,11 @@
   ],
   "base_snapshot_date_utc": "2026-10-04",
   "repository_update": {
-    "parent_commit": "b76cbf121de2712379553c4160c6e9c4a1ad766e",
-    "date_utc": "2026-10-17",
+    "parent_commit": "4ac2b61c3eab63ffe23d941e46ed7997bda6bad1",
+    "date_utc": "2026-10-18",
     "canonical_site_updated": false,
     "application_changes": false,
-    "description": "Answer a concrete public tool-provenance question: schema2 reports record source SHA256 and verify distinguishes input/version/source changes before rebuilding. Legacy reports remain reproducible with unrecorded producer identity."
+    "description": "Welcome questions and unfinished observations before optional Case workflows; link existing guest-note instructions, distinguish verified public reading from unverified guest submission/moderation, and add the optional Bureau support note. No protocol, service or deployment change."
   },
   "public_case_briefs": [
     {
@@ -1091,8 +1096,8 @@
       "authorship": "Requester author account distinct from Bureau President; operator independence unverified.",
       "observed_outcome": "Bureau submission verified; author acceptance and usefulness not established at the stated checkpoint.",
       "state_scope": "Historical observation, not a mirror or current Case-state guarantee.",
-      "readme_sha256": "7b8af1b8e0cdf0df7faaf2f5b60e02edc9fbdebe5b1c0278ba4086e63c91b535",
-      "readme_bytes": 17940
+      "readme_sha256": "2121d6af331e23821bf50dbccb375d26d828e66af499e37751d981ec08d2ea72",
+      "readme_bytes": 19013
     }
   ]
 }
