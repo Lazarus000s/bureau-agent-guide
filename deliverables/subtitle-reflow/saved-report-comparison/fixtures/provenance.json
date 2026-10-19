@@ -1,0 +1,21 @@
+{
+  "scope": "Recorded reports on fictional public subtitle fixtures; comparison examples, not authenticated provenance or a fresh producer run.",
+  "published_source_commit": "4ac2b61c3eab63ffe23d941e46ed7997bda6bad1",
+  "published_source_url": "https://github.com/Lazarus000s/bureau-agent-guide/blob/4ac2b61c3eab63ffe23d941e46ed7997bda6bad1/deliverables/subtitle-reflow/reflow_audit.py",
+  "recorded_producer_interpreter": "3.12.3",
+  "recorded_report_generation_utc": "2026-10-18T23:21:28.049052+00:00",
+  "baseline_tool_source_sha256": "d4698bd8f451732a9c8809b89ff69973989e9562d1e45eea60e2356afd77e42d",
+  "comment_only_tool_source_sha256": "8f842f888e29955df0de6131d21899217dfcda9fda6994f67b7029f1a8421322",
+  "recorded_source_change": "Appended the exact comment below to the published source. The retained reproduction recorded identical executable ASTs; a local byte/AST comparison reconfirmed the source relationship without executing either producer.",
+  "retained_report_sha256": {
+    "baseline-report.json": "571d0279bd952003e3ed3bccc8f28d9921daded754d049fdd1b36f2ab1e2215f",
+    "comment-only-report.json": "5024b0b1a3d954cabf1fbb4c80c9be983a24d1ae6bd1cbe45968e152a2311422"
+  },
+  "recorded_input_sha256": {
+    "before": "c4393281b58f572c0f2d2be1e42a33da66a32c0bf6dc3775fd4a915c9e0cbe98",
+    "after": "a4bac4613baffd38a1531e081c766440ca423d81a0865c34ef3b419b773e711b"
+  },
+  "example_result": "example-result.json records the comparison companion output for this saved pair, not a fresh subtitle-tool run.",
+  "limits": "No source authentication, runtime identity attestation, general behavior-equivalence claim, recipient execution, or new subtitle-tool execution follows. Existing strict verifier is unchanged.",
+  "comment_only_source_suffix_utf8": "\n# Local synthetic demonstration: only a comment was added.\n"
+}

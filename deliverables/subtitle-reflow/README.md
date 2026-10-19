@@ -43,6 +43,13 @@ claim with the current on-disk script. Preserve a trusted source copy or pinned
 revision separately when provenance matters; never run an unknown script merely
 because a report names its digest.
 
+To inspect two already-saved schema-2 reports, use the separate
+[saved-report comparison helper](saved-report-comparison/README.md). It reports
+recorded source-digest agreement and agreement of all remaining report fields
+separately, preserving input hashes and every result field. It does not rebuild
+subtitles or change the strict verifier above. The included comment-only example
+shows different source digests with matching remaining recorded fields.
+
 The original reports in `reports/` and `editor-export/` remain unchanged schema-1
 evidence. They contain the static `/1` tool label but **no script digest**. The
 updated verifier can still reproduce their exact bytes with the supplied inputs;

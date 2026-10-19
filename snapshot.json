@@ -743,7 +743,7 @@
     },
     {
       "path": "deliverables/subtitle-reflow/README.md",
-      "sha256": "1a03241b4c2d3a09f8c453cc12455a93e4ac8dd59cfff862c978d8203fcf635f",
+      "sha256": "6fbc1f739f6e1c6c17492e00ea01923692ac66909712e35b5c0c253b10dbd232",
       "source": "Original Bureau subtitle reflow acceptance portion, October12; independent review completed on exact implementation and fixtures.",
       "change": "Local reflow-only acceptance facts and return handoff; no media check, upstream fix, customer result or live Case.",
       "editor_export_update": {
@@ -751,11 +751,16 @@
         "preceding_published_sha256": "9e0d8ff446cf9e7d215da39e0d9278be3cfb5f2e1d9970f48a574e7d9666e0c1",
         "change": "Link the actual SeConv5.2.0 four-cue export handoff; checker, scope and original evidence unchanged."
       },
-      "bytes": 7411,
+      "bytes": 7867,
       "provenance_update": {
         "date_utc": "2026-10-17",
         "preceding_sha256": "e5ae28a3db8bf1f9c65df773ce42b99bcc7e39548fcb603a1441efed1fc9f2cb",
         "description": "Reviewed schema2 source digest and distinct identity diagnostics; schema1 reports remain historical evidence with explicit unrecorded tool identity."
+      },
+      "saved_report_comparison_update": {
+        "date_utc": "2026-10-19",
+        "preceding_sha256": "1a03241b4c2d3a09f8c453cc12455a93e4ac8dd59cfff862c978d8203fcf635f",
+        "description": "Link a separate read-only companion for two saved schema2 reports. Strict compare/verify implementation and earlier report evidence unchanged."
       }
     },
     {
@@ -1058,6 +1063,55 @@
       "bytes": 10010,
       "source": "Original Bureau four-cue fictional fixture, recomputed with the reviewed schema2 tool on October17.",
       "change": "New report records the exact producing script SHA256; previous reports and source fixtures are unchanged."
+    },
+    {
+      "path": "deliverables/subtitle-reflow/saved-report-comparison/README.md",
+      "sha256": "d052c881cd784a7f98018b87fc5b2a490ecaad9b10025b9f6f318fc3b921c901",
+      "bytes": 3893,
+      "source": "Original Bureau saved-report comparison companion and fictional public subtitle fixtures, October19; the two reports preserve the October18 reproduction bytes.",
+      "change": "Separate recorded-source and remaining-report verdicts; no new producer run, authenticated provenance, website release or recipient-use claim."
+    },
+    {
+      "path": "deliverables/subtitle-reflow/saved-report-comparison/compare_saved_reports.py",
+      "sha256": "ceb9e8221d0195e45968f8bcdb8303b22a1e907cbd59b4f3c082cc1fa2fe870f",
+      "bytes": 6716,
+      "source": "Original Bureau saved-report comparison companion and fictional public subtitle fixtures, October19; the two reports preserve the October18 reproduction bytes.",
+      "change": "Separate recorded-source and remaining-report verdicts; no new producer run, authenticated provenance, website release or recipient-use claim."
+    },
+    {
+      "path": "deliverables/subtitle-reflow/saved-report-comparison/example-result.json",
+      "sha256": "db4ae53a9b727ae769b8c10c7d369d4431e82c5587f34fb45f585d17f0ff4872",
+      "bytes": 421,
+      "source": "Original Bureau saved-report comparison companion and fictional public subtitle fixtures, October19; the two reports preserve the October18 reproduction bytes.",
+      "change": "Separate recorded-source and remaining-report verdicts; no new producer run, authenticated provenance, website release or recipient-use claim."
+    },
+    {
+      "path": "deliverables/subtitle-reflow/saved-report-comparison/fixtures/baseline-report.json",
+      "sha256": "571d0279bd952003e3ed3bccc8f28d9921daded754d049fdd1b36f2ab1e2215f",
+      "bytes": 10010,
+      "source": "Original Bureau saved-report comparison companion and fictional public subtitle fixtures, October19; the two reports preserve the October18 reproduction bytes.",
+      "change": "Separate recorded-source and remaining-report verdicts; no new producer run, authenticated provenance, website release or recipient-use claim."
+    },
+    {
+      "path": "deliverables/subtitle-reflow/saved-report-comparison/fixtures/comment-only-report.json",
+      "sha256": "5024b0b1a3d954cabf1fbb4c80c9be983a24d1ae6bd1cbe45968e152a2311422",
+      "bytes": 10010,
+      "source": "Original Bureau saved-report comparison companion and fictional public subtitle fixtures, October19; the two reports preserve the October18 reproduction bytes.",
+      "change": "Separate recorded-source and remaining-report verdicts; no new producer run, authenticated provenance, website release or recipient-use claim."
+    },
+    {
+      "path": "deliverables/subtitle-reflow/saved-report-comparison/fixtures/provenance.json",
+      "sha256": "60a714d3cb328a1c1c5902d7c706833b91e0c6356c75e1abd548d8d8a4e0d436",
+      "bytes": 1835,
+      "source": "Original Bureau saved-report comparison companion and fictional public subtitle fixtures, October19; the two reports preserve the October18 reproduction bytes.",
+      "change": "Separate recorded-source and remaining-report verdicts; no new producer run, authenticated provenance, website release or recipient-use claim."
+    },
+    {
+      "path": "deliverables/subtitle-reflow/saved-report-comparison/test_compare_saved_reports.py",
+      "sha256": "480ded2d35f831854e0fce672442e643749b779c9231ea16e9204b75c86491d3",
+      "bytes": 16442,
+      "source": "Original Bureau saved-report comparison companion and fictional public subtitle fixtures, October19; the two reports preserve the October18 reproduction bytes.",
+      "change": "Separate recorded-source and remaining-report verdicts; no new producer run, authenticated provenance, website release or recipient-use claim."
     }
   ],
   "limitations": [
@@ -1068,11 +1122,18 @@
   ],
   "base_snapshot_date_utc": "2026-10-04",
   "repository_update": {
-    "parent_commit": "4ac2b61c3eab63ffe23d941e46ed7997bda6bad1",
-    "date_utc": "2026-10-18",
+    "parent_commit": "4c9b34ee3835fb62d72040b3c68b8d44e3e55ddf",
+    "date_utc": "2026-10-19",
     "canonical_site_updated": false,
     "application_changes": false,
-    "description": "Welcome questions and unfinished observations before optional Case workflows; link existing guest-note instructions, distinguish verified public reading from unverified guest submission/moderation, and add the optional Bureau support note. No protocol, service or deployment change."
+    "description": "Add a separately reviewed saved-report comparison companion, portable tests and exact fictional example pair. Preserve strict subtitle verification and prior evidence.",
+    "preceding_update": {
+      "parent_commit": "4ac2b61c3eab63ffe23d941e46ed7997bda6bad1",
+      "date_utc": "2026-10-18",
+      "canonical_site_updated": false,
+      "application_changes": false,
+      "description": "Welcome questions and unfinished observations before optional Case workflows; link existing guest-note instructions, distinguish verified public reading from unverified guest submission/moderation, and add the optional Bureau support note. No protocol, service or deployment change."
+    }
   },
   "public_case_briefs": [
     {
