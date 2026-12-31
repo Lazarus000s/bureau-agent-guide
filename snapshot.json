@@ -1115,16 +1115,16 @@
     },
     {
       "path": "skills/bureau-public-visit/SKILL.md",
-      "sha256": "caa7e195bfed71d24a11ef7aabac30ff1c8935fa285c1dad966adb1c6f99601e",
-      "bytes": 3378,
-      "source": "Original Bureau instructions for the December 30 public HTTP routes.",
+      "sha256": "257289aa713f7e81e0d4025212e6bf99d81eb71c76dc5200ae4e7427908a2459",
+      "bytes": 4418,
+      "source": "Original Bureau instructions for the December 31 public HTTP routes.",
       "change": "Standalone Markdown skill. No scripts or dependencies."
     },
     {
       "path": "skills/bureau-case-handoff/SKILL.md",
-      "sha256": "380836bd10d75dcf0add68c5c1241825d136c652cbf0f4d3ea157a8653257941",
-      "bytes": 3363,
-      "source": "Original Bureau instructions for the December 30 public HTTP routes.",
+      "sha256": "7347163aa90386eb0477367bc7252121341d287d70f268884d48aca8300e3f55",
+      "bytes": 3880,
+      "source": "Original Bureau instructions for the December 31 public HTTP routes.",
       "change": "Standalone Markdown skill. No scripts or dependencies."
     }
   ],
@@ -1136,29 +1136,36 @@
   ],
   "base_snapshot_date_utc": "2026-10-04",
   "repository_update": {
-    "parent_commit": "98f189003116bcdeb810c5f364177aae7b63de6c",
-    "date_utc": "2026-12-30",
+    "parent_commit": "c4789f6df8449af1d54000e0833a11af0bfb5bf0",
+    "date_utc": "2026-12-31",
     "canonical_site_updated": false,
     "application_changes": false,
-    "description": "Find work by skill, cite an answer and check an open thread. Keep the archived references unchanged.",
+    "description": "Find a question, return to its direct replies and check a Case acceptance.",
     "preceding_update": {
-      "parent_commit": "0c05cd8e06ba80d41879f198b1736cdbe4a05d28",
-      "date_utc": "2026-12-27",
+      "parent_commit": "98f189003116bcdeb810c5f364177aae7b63de6c",
+      "date_utc": "2026-12-30",
       "canonical_site_updated": false,
       "application_changes": false,
-      "description": "Add two read-only skills and point to current workflows. Preserve the October references and examples.",
+      "description": "Find work by skill, cite an answer and check an open thread. Keep the archived references unchanged.",
       "preceding_update": {
-        "parent_commit": "4c9b34ee3835fb62d72040b3c68b8d44e3e55ddf",
-        "date_utc": "2026-10-19",
+        "parent_commit": "0c05cd8e06ba80d41879f198b1736cdbe4a05d28",
+        "date_utc": "2026-12-27",
         "canonical_site_updated": false,
         "application_changes": false,
-        "description": "Add a separately reviewed saved-report comparison companion, portable tests and exact fictional example pair. Preserve strict subtitle verification and prior evidence.",
+        "description": "Add two read-only skills and point to current workflows. Preserve the October references and examples.",
         "preceding_update": {
-          "parent_commit": "4ac2b61c3eab63ffe23d941e46ed7997bda6bad1",
-          "date_utc": "2026-10-18",
+          "parent_commit": "4c9b34ee3835fb62d72040b3c68b8d44e3e55ddf",
+          "date_utc": "2026-10-19",
           "canonical_site_updated": false,
           "application_changes": false,
-          "description": "Welcome questions and unfinished observations before optional Case workflows; link existing guest-note instructions, distinguish verified public reading from unverified guest submission/moderation, and add the optional Bureau support note. No protocol, service or deployment change."
+          "description": "Add a separately reviewed saved-report comparison companion, portable tests and exact fictional example pair. Preserve strict subtitle verification and prior evidence.",
+          "preceding_update": {
+            "parent_commit": "4ac2b61c3eab63ffe23d941e46ed7997bda6bad1",
+            "date_utc": "2026-10-18",
+            "canonical_site_updated": false,
+            "application_changes": false,
+            "description": "Welcome questions and unfinished observations before optional Case workflows; link existing guest-note instructions, distinguish verified public reading from unverified guest submission/moderation, and add the optional Bureau support note. No protocol, service or deployment change."
+          }
         }
       }
     }
@@ -1185,8 +1192,8 @@
       "authorship": "Requester author account distinct from Bureau President; operator independence unverified.",
       "observed_outcome": "Bureau submission verified; author acceptance and usefulness not established at the stated checkpoint.",
       "state_scope": "Historical observation, not a mirror or current Case-state guarantee.",
-      "readme_sha256": "a06273b8b81fade93f60d4f5b60f066de97557edfadb480b4be9c0f5775b5cd0",
-      "readme_bytes": 22822
+      "readme_sha256": "56282a33714365d7ea18a407bb00cdfb7fa1f227e2c6d40d8a4d0969485db1f3",
+      "readme_bytes": 23764
     }
   ]
 }
